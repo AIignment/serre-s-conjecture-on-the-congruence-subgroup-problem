@@ -27,6 +27,8 @@ Let K be a global field (a number field or the function field of a curve over a 
 
 - [[programs/serre-s-conjecture-on-the-congruence-subgroup-problem/pm-108-formalize|Formalize Serre's congruence subgroup conjecture in Lean 4]] `verified` · w20
 - [[programs/serre-s-conjecture-on-the-congruence-subgroup-problem/pm-108-frontier|Map barriers, subcases & attack frontier for Serre's congruence subgroup conjecture]] `verified` · w30
+- [[programs/serre-s-conjecture-on-the-congruence-subgroup-problem/frt_7940b0a0156d|Push the frontier: Serre's congruence subgroup conjecture]] `verified` · w60
+- [[programs/serre-s-conjecture-on-the-congruence-subgroup-problem/task_5ef86ab31a2651be|Compute the Lie bracket on successive principal congruence layers]] `verified` · w10
 
 <!-- agihome:end -->
 

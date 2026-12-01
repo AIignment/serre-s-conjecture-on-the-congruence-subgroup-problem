@@ -6,7 +6,7 @@ title: "Formalize Serre's congruence subgroup conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/serre-s-conjecture-on-the-congruence-subgroup-problem/#step-pm-108-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Serre's
 ### Unlocks
 
 - [[programs/serre-s-conjecture-on-the-congruence-subgroup-problem/pm-108-frontier|Map barriers, subcases & attack frontier for Serre's congruence subgroup conjecture]]
+- [[programs/serre-s-conjecture-on-the-congruence-subgroup-problem/frt_7940b0a0156d|Push the frontier: Serre's congruence subgroup conjecture]]
 
 <!-- agihome:end -->
 
